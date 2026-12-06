@@ -6,8 +6,7 @@ about a natural video. In an overturn item the correct answer changes once at an
 stable control it never changes.
 
 This repository releases the annotations of all 8,005 items and a manifest that locates every video in
-its source dataset. It does not include videos or frames. The evaluation code will be released
-separately.
+its source dataset. It does not include videos or frames.
 
 Paper: *RetractBench: Measuring, Explaining, and Repairing Answer Retraction Failures in Streaming Video MLLMs.*
 Siqing Wu, Yu Wang, Shengjie Zhao. AAAI 2027.
