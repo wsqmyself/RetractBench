@@ -1,0 +1,12 @@
+RetractBench annotations
+Copyright (c) the RetractBench authors
+
+The annotation files in this repository (data/*.jsonl, metadata/*) are licensed under the
+Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International License (CC BY-NC-SA 4.0).
+
+Full legal code: https://creativecommons.org/licenses/by-nc-sa/4.0/legalcode
+Summary:         https://creativecommons.org/licenses/by-nc-sa/4.0/
+
+This repository contains no videos or frames. The videos referenced by metadata/videos.jsonl belong
+to their original datasets and remain under those datasets' licenses and terms of use, which you must
+obtain and accept separately.
